@@ -8,7 +8,7 @@ from uuid import uuid4
 from datetime import datetime, timezone
 import httpx
 
-from . import rag
+from . import rag, context
 from .db import transaction, event
 from .policy import triage, validate, INJECTION, normalize
 
@@ -44,18 +44,22 @@ def claim():
         token = str(uuid4())
         db.execute(
             """UPDATE advice_jobs SET state='processing',lease_token=%s,
-             lease_until=DATE_ADD(UTC_TIMESTAMP(6),INTERVAL 120 SECOND),
+             lease_until=DATE_ADD(UTC_TIMESTAMP(6),INTERVAL 360 SECOND),
              started_at=COALESCE(started_at,UTC_TIMESTAMP(6)),attempts=attempts+1 WHERE case_id=%s""",
             (token, cid),
         )
         db.execute(
-            """SELECT case_id,question_text,preferred_language,revision,expert_status,
+            """SELECT case_id,server_received_at,question_text,preferred_language,revision,expert_status,
                      photo IS NOT NULL AS has_photo FROM cases WHERE case_id=%s""",
             (cid,),
         )
         record = db.fetchone()
         event(db, cid, "processing")
         return record, token
+
+
+def overdue(case):
+    return (now() - case["server_received_at"]).total_seconds() > 300
 
 
 def run_one():
@@ -68,8 +72,15 @@ def run_one():
     state, safety = "escalated", "withheld"
     answer = retrieved = generated = None
     sources = []
+    trace = {}
+
+    def mark(name):
+        trace[name] = now().isoformat() + "Z"
+
     try:
-        if case["expert_status"] != "pending" or case["revision"] != 1:
+        if overdue(case):
+            reason = "Advice deadline exceeded"
+        elif case["expert_status"] != "pending" or case["revision"] != 1:
             reason = "Expert already handling case"
         elif reason and not reason.startswith("Potentially"):
             pass
@@ -78,12 +89,15 @@ def run_one():
         elif case["has_photo"]:
             reason = reason or "Photo requires expert review"
         else:
+            mark("retrieval_started_at")
             hits = rag.retrieve(case)
             retrieved = now()
-            if hits:
+            if hits and not overdue(case):
+                mark("generation_started_at")
                 raw = rag.generate(case, hits)
                 generated = now()
                 proposal = validate(raw, case, hits)
+                mark("grounded_at")
                 answer = proposal.advice
                 if proposal.priority == "high":
                     rank, reason = "high", "Model suggested urgent review"
@@ -120,6 +134,14 @@ def run_one():
         )
         if db.fetchone()["lease_token"] != token:
             return True
+        if overdue(case):
+            answer, sources, state, safety, reason = (
+                None,
+                [],
+                "escalated",
+                "withheld",
+                "Advice deadline exceeded",
+            )
         if answer:
             try:
                 active = rag.catalog(db, True)
@@ -138,6 +160,14 @@ def run_one():
         if latest["revision"] == 1:
             db.execute("UPDATE cases SET priority=%s WHERE case_id=%s", (rank, cid))
         stamp = now()
+        if answer and (stamp - case["server_received_at"]).total_seconds() > 300:
+            answer, sources, state, safety, reason = (
+                None,
+                [],
+                "escalated",
+                "withheld",
+                "Advice deadline exceeded",
+            )
         db.execute(
             """UPDATE advice_jobs SET state=%s,reason=%s,safety=%s,lease_token=NULL,
           lease_until=NULL,retrieved_at=%s,generated_at=%s,validated_at=%s,available_at=%s,
@@ -157,6 +187,7 @@ def run_one():
                 cid,
             ),
         )
+        event(db, cid, "processing_trace", **trace)
         event(db, cid, state, reason=reason, safety=safety, sources=sources)
     return True
 
@@ -164,17 +195,22 @@ def run_one():
 def start():
     stop = threading.Event()
 
-    def loop():
+    def loop(task):
         while not stop.is_set():
             try:
-                if run_one():
+                if task():
                     continue
             except Exception as exc:
                 log.warning("Queue deferred: %s", type(exc).__name__)
             stop.wait(1)
 
     if os.getenv("WORKER_ENABLED", "1") == "1":
-        threading.Thread(target=loop, daemon=True, name="advice-worker").start()
+        threading.Thread(
+            target=loop, args=(run_one,), daemon=True, name="advice-worker"
+        ).start()
+        threading.Thread(
+            target=loop, args=(context.run_one,), daemon=True, name="context-worker"
+        ).start()
     return stop
 
 
@@ -211,8 +247,11 @@ def enrich(db, rows, expert=False):
             if not expert:
                 j["advice"] = None
                 j["sources"] = []
-        if j["advice"] and not j["reason"] and row["revision"] == 1:
-            row["expert_status"] = "notRequired"
+        j["grounding"] = (
+            "validated"
+            if j["advice"] and not j["recheck_required"]
+            else "not established"
+        )
         start = row["server_received_at"]
         available = seconds(start, j["available_at"])
         j["metrics"] = {
@@ -238,4 +277,6 @@ def enrich(db, rows, expert=False):
             k: v.isoformat() + "Z" if isinstance(v, datetime) else v
             for k, v in j.items()
         }
+    if expert:
+        context.attach(db, rows)
     return rows

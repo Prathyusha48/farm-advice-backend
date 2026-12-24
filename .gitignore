@@ -41,3 +41,8 @@ knowledge/approved/*
 !knowledge/approved/README.md
 *ledger*.json
 *.env
+
+knowledge/*.md
+evaluation/run_*.jsonl
+evaluation/llm_evaluation_results.csv
+evaluation/expert_review_template.csv

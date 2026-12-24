@@ -63,3 +63,11 @@ python -m pytest -m "not live and not evaluation" -v
 ```
 
 See [testing guide](TESTING_GUIDE.md) for disposable MySQL, model checks and the 40 pending human evaluation cases. Exact question matching limits coverage. A shared expert key and per-install identities are development controls. Production rollout requires individual accounts, HTTPS, monitoring, backups and privacy controls.
+
+## Cotton draft evaluation and expert context
+
+Read the [isolated evaluation procedure](TESTING_GUIDE.md) and [measured results](evaluation/LLM_EVALUATION_REPORT.md). Place the authorised local draft in knowledge/cotton_crop_knowledge_base.md and run `python -m backend.cotton` with Ollama running. The importer splits COT-01 through COT-23 and associates S01–S21 URLs without embedding the bibliography. Chroma uses a separate collection per document digest and embedding model. This draft is excluded from Git and cannot authorise real answers.
+
+The isolated harness uses full-question language patterns, multilingual vector retrieval and bounded model selection of an aligned passage or abstention. English quotations are extracted by sentence position. Hindi and Telugu candidates are fixed draft translations awaiting review. This deliberately narrow demonstration cannot answer arbitrary paraphrases. Production uses the reviewed JSON card workflow above. An optional section ID on a reviewed passage preserves its COT reference. Replacing a seasonal card requires a new version and ledger entry.
+
+All cases remain in expert review after AI availability. The expert-only worker selects verbatim spans from the reported text. Field labels are in English, with original-language evidence. Missing details are marked explicitly. Failures use a labelled fallback. Summaries are evidence excerpts, not diagnoses. Processing stages and expert context use existing case_events. No destructive migration is required. The advice worker withholds late results after 300 seconds from server receipt. Delivery timing uses a separate cache acknowledgement.

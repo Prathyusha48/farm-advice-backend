@@ -91,7 +91,7 @@ def test_delivery(client, index, payload, monkeypatch, lang, expert):
         and ai["language"] == lang
         and ai["metrics"]["within_target"]
     )
-    assert r["expert_status"] == "notRequired" and len(ai["sources"]) == 2
+    assert r["expert_status"] == "pending" and len(ai["sources"]) == 2
     for _ in range(2):
         assert client.post(
             Q + "/" + payload["submission_id"] + "/ack", json={}

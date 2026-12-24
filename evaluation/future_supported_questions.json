@@ -1,0 +1,282 @@
+[
+  {
+    "id": "F1",
+    "section": "COT-01",
+    "question": "Which local factors should guide cotton spacing?",
+    "review": "pending",
+    "execution": "not run"
+  },
+  {
+    "id": "F2",
+    "section": "COT-01",
+    "question": "What should I consider when choosing a cotton variety?",
+    "review": "pending",
+    "execution": "not run"
+  },
+  {
+    "id": "F3",
+    "section": "COT-02",
+    "question": "When is competition from weeds particularly important?",
+    "review": "pending",
+    "execution": "not run"
+  },
+  {
+    "id": "F4",
+    "section": "COT-02",
+    "question": "Can irrigation channels carry infested weeds?",
+    "review": "pending",
+    "execution": "not run"
+  },
+  {
+    "id": "F5",
+    "section": "COT-03",
+    "question": "What should I check before choosing an irrigation schedule?",
+    "review": "pending",
+    "execution": "not run"
+  },
+  {
+    "id": "F6",
+    "section": "COT-03",
+    "question": "क्या लाल पत्तियाँ देखकर ही सिंचाई बढ़ानी चाहिए?",
+    "review": "pending",
+    "execution": "not run"
+  },
+  {
+    "id": "F7",
+    "section": "COT-04",
+    "question": "Can weather contribute to cotton reddening?",
+    "review": "pending",
+    "execution": "not run"
+  },
+  {
+    "id": "F8",
+    "section": "COT-04",
+    "question": "ఎర్ర ఆకులు కనిపిస్తే ఏమి తనిఖీ చేయాలి?",
+    "review": "pending",
+    "execution": "not run"
+  },
+  {
+    "id": "F9",
+    "section": "COT-05",
+    "question": "Does reddening alone confirm nitrogen deficiency?",
+    "review": "pending",
+    "execution": "not run"
+  },
+  {
+    "id": "F10",
+    "section": "COT-05",
+    "question": "What should I assess before deciding nutrient inputs?",
+    "review": "pending",
+    "execution": "not run"
+  },
+  {
+    "id": "F11",
+    "section": "COT-06",
+    "question": "पीले किनारों वाली पुरानी पत्तियों के साथ क्या तुलना करूँ?",
+    "review": "pending",
+    "execution": "not run"
+  },
+  {
+    "id": "F12",
+    "section": "COT-06",
+    "question": "Can insects also cause damage at leaf margins?",
+    "review": "pending",
+    "execution": "not run"
+  },
+  {
+    "id": "F13",
+    "section": "COT-07",
+    "question": "How can I recognise an adult jassid?",
+    "review": "pending",
+    "execution": "not run"
+  },
+  {
+    "id": "F14",
+    "section": "COT-07",
+    "question": "జాసిడ్లు ఆకుల అడుగు భాగంలో ఎక్కడ ఉంటాయి?",
+    "review": "pending",
+    "execution": "not run"
+  },
+  {
+    "id": "F15",
+    "section": "COT-08",
+    "question": "Can ant activity accompany cotton aphids?",
+    "review": "pending",
+    "execution": "not run"
+  },
+  {
+    "id": "F16",
+    "section": "COT-08",
+    "question": "What other visible signs might accompany sticky aphid deposits?",
+    "review": "pending",
+    "execution": "not run"
+  },
+  {
+    "id": "F17",
+    "section": "COT-09",
+    "question": "सफेद मक्खी के छोटे बच्चे कहाँ दिखते हैं?",
+    "review": "pending",
+    "execution": "not run"
+  },
+  {
+    "id": "F18",
+    "section": "COT-09",
+    "question": "Are trap catches alone enough to justify treatment?",
+    "review": "pending",
+    "execution": "not run"
+  },
+  {
+    "id": "F19",
+    "section": "COT-10",
+    "question": "What marks can thrips leave on cotton foliage?",
+    "review": "pending",
+    "execution": "not run"
+  },
+  {
+    "id": "F20",
+    "section": "COT-10",
+    "question": "Why should I inspect tender leaves before attributing damage to thrips?",
+    "review": "pending",
+    "execution": "not run"
+  },
+  {
+    "id": "F21",
+    "section": "COT-11",
+    "question": "Where should I look for waxy white clusters?",
+    "review": "pending",
+    "execution": "not run"
+  },
+  {
+    "id": "F22",
+    "section": "COT-11",
+    "question": "How can I avoid moving infested weeds through water?",
+    "review": "pending",
+    "execution": "not run"
+  },
+  {
+    "id": "F23",
+    "section": "COT-12",
+    "question": "What visible signs might occur on damaged bolls?",
+    "review": "pending",
+    "execution": "not run"
+  },
+  {
+    "id": "F24",
+    "section": "COT-12",
+    "question": "పత్తి కాయల పైభాగం మాత్రమే పరిశీలించడం సరిపోతుందా?",
+    "review": "pending",
+    "execution": "not run"
+  },
+  {
+    "id": "F25",
+    "section": "COT-13",
+    "question": "Which shoots can be affected before flowering?",
+    "review": "pending",
+    "execution": "not run"
+  },
+  {
+    "id": "F26",
+    "section": "COT-13",
+    "question": "Do drooping cotton shoots establish a bollworm diagnosis?",
+    "review": "pending",
+    "execution": "not run"
+  },
+  {
+    "id": "F27",
+    "section": "COT-14",
+    "question": "What colour changes might occur in water-soaked leaf spots?",
+    "review": "pending",
+    "execution": "not run"
+  },
+  {
+    "id": "F28",
+    "section": "COT-15",
+    "question": "Does humid weather favour Alternaria leaf blight?",
+    "review": "pending",
+    "execution": "not run"
+  },
+  {
+    "id": "F29",
+    "section": "COT-16",
+    "question": "मुरझाए कपास के पौधों में उपचार से पहले क्या जाँचें?",
+    "review": "pending",
+    "execution": "not run"
+  },
+  {
+    "id": "F30",
+    "section": "COT-17",
+    "question": "Can damaged roots make plants easier to pull out?",
+    "review": "pending",
+    "execution": "not run"
+  },
+  {
+    "id": "F31",
+    "section": "COT-18",
+    "question": "Where might grey powder-like growth occur?",
+    "review": "pending",
+    "execution": "not run"
+  },
+  {
+    "id": "F32",
+    "section": "COT-19",
+    "question": "How can boll rot affect seed and lint?",
+    "review": "pending",
+    "execution": "not run"
+  },
+  {
+    "id": "F33",
+    "section": "COT-19",
+    "question": "దెబ్బతిన్న కాయల పత్తిని మంచి పత్తితో కలపవచ్చా?",
+    "review": "pending",
+    "execution": "not run"
+  },
+  {
+    "id": "F34",
+    "section": "COT-20",
+    "question": "Which parts should I inspect when scouting?",
+    "review": "pending",
+    "execution": "not run"
+  },
+  {
+    "id": "F35",
+    "section": "COT-20",
+    "question": "What should guide a pest management decision?",
+    "review": "pending",
+    "execution": "not run"
+  },
+  {
+    "id": "F36",
+    "section": "COT-21",
+    "question": "What field observations should I record before asking for urgent help?",
+    "review": "pending",
+    "execution": "not run"
+  },
+  {
+    "id": "F37",
+    "section": "COT-21",
+    "question": "क्या एक फोटो से पक्का निदान हो सकता है?",
+    "review": "pending",
+    "execution": "not run"
+  },
+  {
+    "id": "F38",
+    "section": "COT-22",
+    "question": "Which cotton should be kept separate after picking?",
+    "review": "pending",
+    "execution": "not run"
+  },
+  {
+    "id": "F39",
+    "section": "COT-22",
+    "question": "Why should I dry seed cotton in shade?",
+    "review": "pending",
+    "execution": "not run"
+  },
+  {
+    "id": "F40",
+    "section": "COT-23",
+    "question": "What background information matters when interpreting crop symptoms?",
+    "review": "pending",
+    "execution": "not run"
+  }
+]

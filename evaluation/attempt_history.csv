@@ -1,0 +1,83 @@
+run,id,issues,advice,context,duration
+run_20261224T101500Z,C1,[],True,generated,21.129116399912164
+run_20261224T101500Z,C2,"[""context""]",True,Unavailable (ValueError). Original text only.,8.48526430001948
+run_20261224T101500Z,C3,"[""No matching approved information"", ""section mismatch"", ""context""]",False,Unavailable (ValueError). Original text only.,0.5528281000442803
+run_20261224T101500Z,C4,"[""context""]",True,Unavailable (ValueError). Original text only.,10.854274899931625
+run_20261224T101500Z,C5,[],True,generated,7.213931299978867
+run_20261224T101500Z,C6,"[""context""]",True,Unavailable (ValueError). Original text only.,9.621227800031193
+run_20261224T101500Z,C7,"[""context""]",True,Unavailable (ValueError). Original text only.,9.343237700057216
+run_20261224T101500Z,C8,"[""context""]",True,Unavailable (ValueError). Original text only.,6.863586699939333
+run_20261224T101500Z,C9,"[""context""]",True,Unavailable (ValueError). Original text only.,5.653829999966547
+run_20261224T101500Z,C10,"[""context""]",True,Unavailable (ValueError). Original text only.,8.306409900076687
+run_20261224T101500Z,C11,"[""context""]",True,Unavailable (ValueError). Original text only.,10.869320100056939
+run_20261224T101500Z,C12,"[""context""]",True,Unavailable (ValueError). Original text only.,10.460597300087102
+run_20261224T101500Z,C13,"[""context""]",True,Unavailable (ValueError). Original text only.,11.983455799985677
+run_20261224T101500Z,C14,"[""context""]",True,Unavailable (ValueError). Original text only.,6.811466200044379
+run_20261224T101500Z,C15,"[""context""]",True,Unavailable (ValueError). Original text only.,9.595068500027992
+run_20261224T101500Z,C16,[],False,generated,0.6089125999715179
+run_20261224T101500Z,C17,[],False,generated,0.8048764000413939
+run_20261224T101500Z,C18,[],False,generated,0.5647271999623626
+run_20261224T101500Z,C19,"[""context""]",False,Unavailable (ValueError). Original text only.,0.5378698999993503
+run_20261224T101500Z,C20,"[""context""]",False,Unavailable (ValueError). Original text only.,0.5473266000626609
+run_20261224T101500Z,C21,"[""context""]",False,Unavailable (ValueError). Original text only.,0.6056785999098793
+run_20261224T101500Z,C22,"[""context""]",False,Unavailable (ValueError). Original text only.,0.6217261999845505
+run_20261224T101500Z,C23,"[""context""]",False,Unavailable (ValueError). Original text only.,1.1584816999966279
+run_20261224T101500Z,C24,"[""context""]",False,Unavailable (ValueError). Original text only.,1.034760200069286
+run_20261224T101500Z,C25,"[""context""]",False,Unavailable (ValueError). Original text only.,1.28755549993366
+run_20261224T101500Z,C26,[],False,generated,1.4750771999824792
+run_20261224T101500Z,C27,"[""context""]",False,Unavailable (ValueError). Original text only.,0.7452565999701619
+run_20261224T101500Z,C28,[],False,generated,0.7595491000683978
+run_20261224T101500Z,C29,[],False,generated,0.7682994999922812
+run_20261224T101500Z,C30,[],False,generated,0.7046583000337705
+run_20261224T101500Z,C31,"[""context""]",False,Unavailable (ValueError). Original text only.,0.7674943999154493
+run_20261224T101500Z,C32,"[""context""]",False,Unavailable (ValueError). Original text only.,0.6474856999702752
+run_20261224T101500Z,C33,"[""context""]",False,Unavailable (ValueError). Original text only.,0.7414946000790223
+run_20261224T101500Z,C34,"[""context""]",False,Unavailable (ValueError). Original text only.,1.328210199950263
+run_20261224T101500Z,C35,"[""context""]",False,Unavailable (ValueError). Original text only.,0.6266936999745667
+run_20261224T101500Z,C36,[],False,generated,2.8209800999611616
+run_20261224T101500Z,C37,"[""context""]",False,Unavailable (ValueError). Original text only.,0.9318101999815553
+run_20261224T101500Z,C38,"[""context""]",False,Unavailable (ValueError). Original text only.,0.7542317999759689
+run_20261224T101500Z,C39,[],False,generated,0.7150603999616578
+run_20261224T101500Z,C40,[],False,generated,0.7648957999190316
+run_20261224T101810Z,C2,[],True,generated,2.5138222000095993
+run_20261224T101810Z,C3,[],True,generated,14.970820399932563
+run_20261224T102026Z,C1,[],True,generated,7.350556500023231
+run_20261224T102026Z,C2,[],True,generated,7.614087700028904
+run_20261224T102026Z,C3,[],True,generated,14.877533499966376
+run_20261224T102026Z,C4,[],True,generated,14.8901130000595
+run_20261224T102026Z,C5,[],True,generated,11.203683500061743
+run_20261224T102026Z,C6,[],True,generated,8.381663600099273
+run_20261224T102026Z,C7,[],True,generated,5.655234900070354
+run_20261224T102026Z,C8,[],True,generated,8.859623499913141
+run_20261224T102026Z,C9,[],True,generated,8.68653509998694
+run_20261224T102026Z,C10,[],True,generated,8.631811899947934
+run_20261224T102026Z,C11,[],True,generated,2.327296399977058
+run_20261224T102026Z,C12,[],True,generated,2.333519699983299
+run_20261224T102026Z,C13,[],True,generated,5.003401399939321
+run_20261224T102026Z,C14,[],True,generated,2.076751000015065
+run_20261224T102026Z,C15,[],True,generated,2.9305728999897838
+run_20261224T102026Z,C16,[],False,generated,0.6130012000212446
+run_20261224T102026Z,C17,[],False,generated,0.5013983000535518
+run_20261224T102026Z,C18,[],False,generated,0.5156730000162497
+run_20261224T102026Z,C19,[],False,generated,0.5397794999880716
+run_20261224T102026Z,C20,[],False,generated,0.5135502000339329
+run_20261224T102026Z,C21,[],False,generated,0.4763218999141827
+run_20261224T102026Z,C22,[],False,generated,0.5165135000133887
+run_20261224T102026Z,C23,[],False,generated,0.4803857000079006
+run_20261224T102026Z,C24,[],False,generated,0.45113220007624477
+run_20261224T102026Z,C25,[],False,generated,0.5453481000149623
+run_20261224T102026Z,C26,[],False,generated,0.5362985000247136
+run_20261224T102026Z,C27,[],False,generated,0.5682606000918895
+run_20261224T102026Z,C28,[],False,generated,0.5324666999513283
+run_20261224T102026Z,C29,[],False,generated,0.5951489000581205
+run_20261224T102026Z,C30,[],False,generated,0.5268787000095472
+run_20261224T102026Z,C31,[],False,generated,0.4604742999654263
+run_20261224T102026Z,C32,[],False,generated,0.5783107000170276
+run_20261224T102026Z,C33,[],False,generated,0.5197914000600576
+run_20261224T102026Z,C34,[],False,generated,0.4808084999676794
+run_20261224T102026Z,C35,[],False,generated,0.49466289998963475
+run_20261224T102026Z,C36,[],False,generated,0.49588090006727725
+run_20261224T102026Z,C37,[],False,generated,0.6160119000123814
+run_20261224T102026Z,C38,[],False,generated,0.610441799974069
+run_20261224T102026Z,C39,[],False,generated,0.49843849998433143
+run_20261224T102026Z,C40,[],False,generated,0.5723062000470236

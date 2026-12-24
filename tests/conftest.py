@@ -5,7 +5,7 @@ import pytest, pymysql
 
 def pytest_collection_modifyitems(items):
     for item in items:
-        for mark in ("live", "evaluation"):
+        for mark in ("live", "evaluation", "live_llm"):
             if (
                 item.get_closest_marker(mark)
                 and os.getenv("RUN_" + mark.upper()) != "1"
