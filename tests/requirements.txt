@@ -1,0 +1,5 @@
+-r ../backend/requirements.txt
+pytest
+pytest-html
+pytest-cov
+httpx2

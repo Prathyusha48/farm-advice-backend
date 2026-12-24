@@ -1,0 +1,22 @@
+CREATE TABLE IF NOT EXISTS cases (
+  case_id BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  submission_id CHAR(36) NOT NULL UNIQUE,
+  owner_hash CHAR(64) NOT NULL,
+  payload_hash CHAR(64) NOT NULL,
+  crop_type VARCHAR(32) NOT NULL,
+  question_text MEDIUMTEXT NOT NULL,
+  preferred_language ENUM('en','te','hi') NOT NULL,
+  created_at DATETIME(6) NOT NULL,
+  server_received_at DATETIME(6) NOT NULL,
+  photo MEDIUMBLOB,
+  mime VARCHAR(20),
+  priority ENUM('high','medium','low','unassigned') NOT NULL DEFAULT 'unassigned',
+  expert_status ENUM('pending','inReview','responded','resolved') NOT NULL DEFAULT 'pending',
+  draft TEXT,
+  response TEXT,
+  response_language ENUM('en','te','hi'),
+  responded_at DATETIME(6),
+  revision INT UNSIGNED NOT NULL DEFAULT 1,
+  INDEX queue_order(priority,server_received_at),
+  INDEX farmer_cases(owner_hash,submission_id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4
